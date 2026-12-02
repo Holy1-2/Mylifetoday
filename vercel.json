@@ -13,6 +13,16 @@
       "permanent": true
     }
   ],
+  "rewrites": [
+    {
+      "source": "/:lang/articles/:slug",
+      "destination": "/rw/index.html"
+    },
+    {
+      "source": "/:lang/media/:id",
+      "destination": "/rw/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

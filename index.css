@@ -6,6 +6,13 @@
   color: #1a1a1a;
 }
 
+.theme-dark,
+.theme-dark body {
+  color-scheme: dark;
+  background-color: #000000;
+  color: #ffffff;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
@@ -20,6 +27,7 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 h1,
