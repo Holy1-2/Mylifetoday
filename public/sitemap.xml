@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kubananimana.rw/rw</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw" />
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/en</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw" />
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/sw</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw" />
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/fr</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw" />
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/rw/verse</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/verse" />
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/en/verse</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/verse" />
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/sw/verse</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/verse" />
@@ -124,7 +124,7 @@
   </url>
   <url>
     <loc>https://kubananimana.rw/fr/verse</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/verse" />
@@ -294,11 +294,29 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kubananimana.rw/rw/terms" />
   </url>
   <url>
+    <loc>https://kubananimana.rw/rw/articles/wari-uzi-akaga-kari-muri-bya-biryo-dukunda-turi-benshi</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/articles/wari-uzi-akaga-kari-muri-bya-biryo-dukunda-turi-benshi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kubananimana.rw/rw/articles/wari-uzi-akaga-kari-muri-bya-biryo-dukunda-turi-benshi" />
+  </url>
+  <url>
     <loc>https://kubananimana.rw/rw/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kubananimana.rw/en/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kubananimana.rw/rw/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
+  </url>
+  <url>
+    <loc>https://kubananimana.rw/en/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="rw" href="https://kubananimana.rw/rw/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://kubananimana.rw/en/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kubananimana.rw/rw/articles/ese-koko-izina-ni-ryo-muntu-menya-inkomoko-n-ubusobanuri-bw-amazina-ya-gikristo" />
   </url>
   <url>
