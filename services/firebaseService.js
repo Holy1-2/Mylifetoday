@@ -5,6 +5,7 @@ import {
   where,
   limit,
   getDocs,
+  getDocsFromServer,
   doc,
   updateDoc,
   addDoc,
@@ -137,7 +138,13 @@ export const getArticles = async (
   const source = includeNonPublished
     ? articlesCollection
     : query(articlesCollection, where('status', '==', 'published'));
-  const snapshot = await getDocs(query(source, limit(ARTICLE_FETCH_LIMIT)));
+  let snapshot;
+  try {
+    snapshot = await getDocsFromServer(query(source, limit(ARTICLE_FETCH_LIMIT)));
+  } catch (error) {
+    console.warn('Server article fetch failed; using the local Firestore cache:', error?.message);
+    snapshot = await getDocs(query(source, limit(ARTICLE_FETCH_LIMIT)));
+  }
   let all = snapshot.docs
     .map(normalizeArticle)
     .filter((a) => (includeNonPublished ? true : isPublished(a)))

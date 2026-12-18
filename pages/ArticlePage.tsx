@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowLeft,
+  ArrowRight,
   Bookmark,
   BookmarkCheck,
   Check,
@@ -11,6 +12,7 @@ import {
   Facebook,
   Heart,
   MessageCircle,
+  PenLine,
   Send,
   Share2,
   Sparkles,
@@ -46,6 +48,8 @@ const ArticlePage = () => {
 
   const [article, setArticle] = useState<Article | null>(null);
   const [related, setRelated] = useState<Article[]>([]);
+  const [suggested, setSuggested] = useState<Article | null>(null);
+  const [suggestionVisible, setSuggestionVisible] = useState(false);
   const [comments, setComments] = useState<Comment[]>([]);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
@@ -86,6 +90,8 @@ const ArticlePage = () => {
             .filter((item) => item.id !== found.id && item.category === found.category)
             .slice(0, 4)
         );
+        const candidates = all.filter((item) => item.id !== found.id);
+        setSuggested(candidates[Math.floor(Math.random() * candidates.length)] || null);
       } catch (error) {
         console.error(error);
         if (active) {
@@ -98,6 +104,43 @@ const ArticlePage = () => {
       active = false;
     };
   }, [slug]);
+
+  useEffect(() => {
+    setSuggestionVisible(false);
+    if (!suggested) return;
+
+    let hasWaited = false;
+    let hasScrolled = false;
+    let dismissed = false;
+    try {
+      dismissed = window.sessionStorage.getItem('mlt-reading-suggestion-dismissed') === '1';
+    } catch {
+      dismissed = false;
+    }
+    if (dismissed) return;
+
+    const showWhenReady = () => {
+      if (hasWaited && hasScrolled) setSuggestionVisible(true);
+    };
+    const timer = window.setTimeout(() => {
+      hasWaited = true;
+      showWhenReady();
+    }, 45000);
+    const handleScroll = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollable > 0 && window.scrollY / scrollable >= 0.18) {
+        hasScrolled = true;
+        showWhenReady();
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [suggested, slug]);
 
   useEffect(() => {
     if (user?.displayName) setAuthorName(user.displayName);
@@ -185,6 +228,10 @@ const ArticlePage = () => {
   const mediaList = [...(article.videos || []), ...(article.mediaEmbeds || [])].filter(Boolean);
   const gallery = (article.gallery || []).filter(Boolean);
   const audios = (article.audio || []).filter(Boolean);
+  const suggestedTitle = suggested
+    ? suggested.title?.[lang] || suggested.title?.en || suggested.title?.rw || ''
+    : '';
+  const suggestedImage = suggested?.image || suggested?.featuredImage || '';
 
   const toggleSave = async () => {
     if (!user) {
@@ -294,6 +341,12 @@ const ArticlePage = () => {
                 <User size={14} />
                 {article.authorName || article.editor || t('editorialDesk')}
               </span>
+              {article.editor && article.editor !== article.authorName && (
+                <span className="flex items-center gap-2">
+                  <PenLine size={14} />
+                  {t('editor')}: {article.editor}
+                </span>
+              )}
               <span className="flex items-center gap-2">
                 <Clock size={14} />
                 {dateLabel(article.publishDate || article.createdAt || article.date)}
@@ -592,6 +645,55 @@ const ArticlePage = () => {
             </div>
           </div>
         </section>
+      )}
+
+      {suggestionVisible && suggested && (
+        <div className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-lg animate-in fade-in slide-in-from-bottom-4 duration-300">
+          <div className="flex items-center gap-3 rounded-2xl bg-[#111111] p-3 text-white shadow-[0_20px_60px_-20px_rgba(0,0,0,0.8)]">
+            {suggestedImage && (
+              <img
+                src={suggestedImage}
+                alt=""
+                className="h-14 w-14 shrink-0 rounded-xl object-cover"
+              />
+            )}
+            <Link
+              to={`/${lang}/articles/${suggested.slug || suggested.id}`}
+              onClick={() => setSuggestionVisible(false)}
+              className="min-w-0 flex-1"
+            >
+              <span className="block text-[10px] font-black uppercase tracking-[0.18em] text-red-400">
+                {t('tryReadThis')}
+              </span>
+              <span className="mt-1 block truncate text-sm font-bold">
+                {truncate(suggestedTitle, 72)}
+              </span>
+            </Link>
+            <Link
+              to={`/${lang}/articles/${suggested.slug || suggested.id}`}
+              onClick={() => setSuggestionVisible(false)}
+              aria-label={t('tryReadThis')}
+              className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-red-600 transition hover:bg-red-500"
+            >
+              <ArrowRight size={18} />
+            </Link>
+            <button
+              type="button"
+              onClick={() => {
+                setSuggestionVisible(false);
+                try {
+                  window.sessionStorage.setItem('mlt-reading-suggestion-dismissed', '1');
+                } catch {
+                  // The prompt still closes for the current page when storage is unavailable.
+                }
+              }}
+              aria-label={t('close')}
+              className="absolute -right-1 -top-2 grid h-7 w-7 place-items-center rounded-full border border-white/10 bg-black text-xs text-white/70"
+            >
+              ×
+            </button>
+          </div>
+        </div>
       )}
 
       {lightbox && (
