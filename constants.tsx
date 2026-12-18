@@ -87,7 +87,7 @@ export const TRANSLATIONS: Translations = {
       linkCopied: { rw: 'Link yakokopowe', en: 'Link copied', sw: 'Kiungo kimenakiliwa', fr: 'Lien copié' },
       viewAll: { rw: 'Reba byose', en: 'View all', sw: 'Tazama zote', fr: 'Tout voir' },
       loadMore: { rw: 'Reba ibindi', en: 'Load more', sw: 'Pakia zaidi', fr: 'Charger plus' },
-      allLoaded: { rw: 'Inkuru zose zaragaragaye', en: 'All articles loaded', sw: 'Makala zote zimepakiwa', fr: 'Tous les articles sont chargés' },
+      allLoaded: { rw: 'Inyandiko zose zaragaragaye', en: 'All articles loaded', sw: 'Makala zote zimepakiwa', fr: 'Tous les articles sont chargés' },
       quickCategories: { rw: 'Ibyiciro byihuse', en: 'Quick categories', sw: 'Kategoria za haraka', fr: 'Catégories rapides' },
       browseCategoriesSubtitle: {
          rw: 'Hitamo ikiciro ukunda utangire gusoma.',
@@ -328,14 +328,14 @@ quizWrongShort: {
          sw: 'Mafundisho rahisi, maombi na hatua za vitendo za kukua kwa imani.',
          fr: 'Enseignements simples, prière et étapes pratiques pour grandir dans la foi.',
       },
-      latestArticles: { rw: 'Inkuru nshya', en: 'Latest articles', sw: 'Makala za hivi karibuni', fr: 'Derniers articles' },
+      latestArticles: { rw: 'Inyandiko nshya', en: 'Latest articles', sw: 'Makala za hivi karibuni', fr: 'Derniers articles' },
       featured: { rw: 'Ibyatoranyijwe', en: 'Featured', sw: 'Zilizochaguliwa', fr: 'À la une' },
       trending: { rw: 'Ibyasomwe cyane', en: 'Trending', sw: 'Maarufu', fr: 'Tendances' },
       browseCategories: { rw: 'Shakisha mu byiciro', en: 'Browse by category', sw: 'Vinjari kwa kategoria', fr: 'Parcourir par catégorie' },
       allCategories: { rw: 'Ibyiciro byose', en: 'All categories', sw: 'Kategoria zote', fr: 'Toutes les catégories' },
       minRead: { rw: 'iminota {minutes} yo gusoma', en: '{minutes} min read', sw: 'dakika za kusoma', fr: '{minutes} min de lecture' },
       minReadOne: { rw: 'umunota 1 wo gusoma', en: '1 min read', sw: 'dakika ya kusoma', fr: '1 min de lecture' },
-      tryReadThis: { rw: 'Soma iyi nkuru', en: 'Try reading this', sw: 'Jaribu kusoma hii', fr: 'Essayez de lire ceci' },
+      tryReadThis: { rw: 'Soma iyi nyandiko', en: 'Try reading this', sw: 'Jaribu kusoma hii', fr: 'Essayez de lire ceci' },
       byLabel: { rw: 'Na', en: 'By', sw: 'Na', fr: 'Par' },
       editorialDesk: { rw: 'Ibiro by\'ubwanditsi', en: 'Editorial Desk', sw: 'Ofisi ya Uhariri', fr: 'Rédaction' },
       editor: { rw: 'Umwanditsi', en: 'Editor', sw: 'Mhariri', fr: 'Éditeur' },
@@ -356,7 +356,7 @@ quizWrongShort: {
       subscribeFailed: { rw: 'Kwiyandikisha byanze. Ongera ugerageze.', en: 'Subscription failed. Please try again.', sw: 'Usajili umeshindikana. Tafadhali jaribu tena.', fr: "L'abonnement a échoué. Veuillez réessayer." },
       mediaHighlights: { rw: 'Amashusho n\'amajwi', en: 'Media highlights', sw: 'Vyakombo maalum', fr: 'Médias à la une' },
       exploreMedia: { rw: 'Reba icyigisho cyose', en: 'Explore all media', sw: 'Vinjari vyombo vyote', fr: 'Explorer tous les médias' },
-      trendingArticles: { rw: 'Inkuru zasomwe cyane', en: 'Trending articles', sw: 'Makala zinazosomwa sana', fr: 'Articles les plus lus' },
+      trendingArticles: { rw: 'Inyandiko zasomwe cyane', en: 'Trending articles', sw: 'Makala zinazosomwa sana', fr: 'Articles les plus lus' },
 
       /* ---------- Article reading ---------- */
       publishedOn: { rw: 'Byasohotse', en: 'Published', sw: 'Ilichapishwa', fr: 'Publié' },
@@ -410,9 +410,9 @@ quizWrongShort: {
          sw: 'Bado hakuna aliyeshiriki alichojifunza. Anzisha mazungumzo! Mawazo yako yanaweza kumtia moyo mtu mwingine.',
          fr: 'Personne n’a encore partagé ce qu’il a retenu. Lancez la conversation ! Votre réflexion pourrait encourager quelqu’un.',
       },
-      similarArticles: { rw: 'Inkuru zisa n\'iyi', en: 'Similar articles', sw: 'Makala zinazofanana', fr: 'Articles similaires' },
-      saveArticle: { rw: 'Bika iyi nkuru', en: 'Save article', sw: 'Hifadhi makala', fr: "Enregistrer l'article" },
-      articleSaved: { rw: 'Inkuru yabitswe', en: 'Article saved', sw: 'Makala imehifadhiwa', fr: 'Article enregistré' },
+      similarArticles: { rw: 'Inyandiko zisa n\'iyi', en: 'Similar articles', sw: 'Makala zinazofanana', fr: 'Articles similaires' },
+      saveArticle: { rw: 'Bika iyi nyandiko', en: 'Save article', sw: 'Hifadhi makala', fr: "Enregistrer l'article" },
+      articleSaved: { rw: 'Inyandiko yabitswe', en: 'Article saved', sw: 'Makala imehifadhiwa', fr: 'Article enregistré' },
       saveToJournal: { rw: 'Bika mu rwibutso', en: 'Save to my journal', sw: 'Hifadhi kwenye daftari langu', fr: 'Enregistrer dans mon journal' },
       signInToSave: { rw: 'Injira kugira ngo ubike', en: 'Sign in to save', sw: 'Ingia ili kuhifadhi', fr: 'Connectez-vous pour enregistrer' },
       readingTime: { rw: 'Igihe cyo gusoma', en: 'Reading time', sw: 'Muda wa kusoma', fr: 'Temps de lecture' },
@@ -428,14 +428,14 @@ quizWrongShort: {
       },
 
       /* ---------- Search ---------- */
-      searchTitle: { rw: 'Shakisha mu nkuru zose', en: 'Search every article', sw: 'Tafuta katika makala zote', fr: 'Rechercher dans tous les articles' },
+      searchTitle: { rw: 'Shakisha mu nyandiko zose', en: 'Search every article', sw: 'Tafuta katika makala zote', fr: 'Rechercher dans tous les articles' },
       searchSubtitle: {
          rw: 'Andika ijambo, umurongo w\'umurongo cyangwa icyiciro.',
          en: 'Type a word, a Bible reference or a category.',
          sw: 'Andika neno, marejeo ya Biblia au kategoria.',
          fr: 'Tapez un mot, une référence biblique ou une catégorie.',
       },
-      searchPlaceholder: { rw: 'Shakisha inkuru, amateka...', en: 'Search articles, topics...', sw: 'Tafuta makala, mada...', fr: 'Rechercher des articles...' },
+      searchPlaceholder: { rw: 'Shakisha inyandiko, amateka...', en: 'Search articles, topics...', sw: 'Tafuta makala, mada...', fr: 'Rechercher des articles...' },
       resultsFor: { rw: 'Ibisubizo kuri', en: 'Results for', sw: 'Matokeo ya', fr: 'Résultats pour' },
       searchEmptyHint: { rw: 'Gerageza ijambo ryoroshye cyangwa icyiciro.', en: 'Try a simpler word or a category.', sw: 'Jaribu neno rahisi au kategoria.', fr: 'Essayez un mot plus simple ou une catégorie.' },
       searching: { rw: 'Turashakisha...', en: 'Searching...', sw: 'Inatafuta...', fr: 'Recherche...' },
@@ -530,7 +530,7 @@ quizWrongShort: {
       prayers: { rw: 'Amasengesho', en: 'Prayers', sw: 'Maombi', fr: 'Prières' },
       answered: { rw: 'Yasubijwe', en: 'Answered', sw: 'Yamejibiwa', fr: 'Exaucée' },
       notes: { rw: 'Inyandiko z\'ibanga', en: 'Private notes', sw: 'Maelezo ya faragha', fr: 'Notes privées' },
-      savedArticles: { rw: 'Inkuru zabitswe', en: 'Saved articles', sw: 'Makala zilizohifadhiwa', fr: 'Articles enregistrés' },
+      savedArticles: { rw: 'Inyandiko zabitswe', en: 'Saved articles', sw: 'Makala zilizohifadhiwa', fr: 'Articles enregistrés' },
       savedVerses: { rw: 'Amagambo yabitswe', en: 'Saved verses', sw: 'Mistari iliyohifadhiwa', fr: 'Versets enregistrés' },
       newReflection: { rw: 'Igitekerezo gishya', en: 'New reflection', sw: 'Tafakari mpya', fr: 'Nouvelle réflexion' },
       newPrayer: { rw: 'Isengesho rishya', en: 'New prayer', sw: 'Maombi mapya', fr: 'Nouvelle prière' },
@@ -680,7 +680,7 @@ Questions? Write to ${BRAND.email}. Your trust is sacred to us.`,
 
 1. Amakuru Dukusanya
    - Imeyili yo kwiyandikisha ku makuru no gufungura konti
-   - Inyandiko ziri mu rwibusto (ibitekerezo, amasengesho, inyandiko, amagambo n'inkuru ubika)
+   - Inyandiko ziri mu rwibusto (ibitekerezo, amasengesho, inyandiko, amagambo n'inyandiko ubika)
    - Ibitekerezo n'ibisubizo utanga ku bushake
    - Imibare y'ikoreshwa itazwi ifasha kunoza urubuga
 
